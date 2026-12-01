@@ -31,6 +31,4 @@ king-phisher
 ```
 rencana kampanye (scope + izin) → buat template → kirim ke grup uji → ukur klik/kredensial → laporan awareness
 ```
-
-> ⚠️ **Wajib** ada izin tertulis dan scope jelas. Phishing terhadap pihak tanpa izin adalah ilegal (UU ITE).
-> Gunakan hanya untuk pelatihan kesadaran keamanan internal atau engagement resmi.
+##lakukan skill ini di ubuntu debian dan perangkat linux lainnnya 
