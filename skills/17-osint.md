@@ -161,16 +161,11 @@ spiderfoot -s target.com -o tab
 ```
 ## 7. getcontact -cek nomor 
 
-https://github.com/xdreizein666/getcontact-cli
+https://github.com/xenonyt3/getcontact-ext.git
 
 
 ```bash
-python gtc.py search 08123456789                  # profil
-python gtc.py search 08123456789 -t tags          # daftar tag
-python gtc.py search 08123456789 --json           # respons mentah
-python gtc.py quota
-python gtc.py batch nomor.csv --delay 2
-python gtc.py cred list
+python gtc_ui.py
 
 ```
 ## Workflow Rekomendasi
