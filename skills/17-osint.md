@@ -29,8 +29,25 @@ curl -s "https://googleapis.com{API_KEY}&cx=${CX_ID}&q=${QUERY}" | jq -r '.items
 
 (Perintah ini menyamar sebagai peramban desktop dan menyimpan respons halaman ke dalam file hasil.html, namun sering kali tetap tertahan oleh proteksi anti-bot Google).
 
+| #   | Platform     | Link profil                                                 |
+|-----|--------------|-------------------------------------------------------------|
+| 1   | 7Cups        | https://www.7cups.com/{target}                       |
+| 2   | AllMyLinks   | https://allmylinks.com/{target}                       |
+| 3   | AniWorld     | https://aniworld.to/user/profil/{target}              |
+| 4   | Blogger      | https://hedywibianto.blogspot.com                           |
+| 5   | F3.cool      | https://f3.cool/hedywibianto/                               |
+| 6   | Giphy        | https://giphy.com/{target}                            |
+| 7   | Houzz        | https://houzz.com/user/{target}                       |
+| 8   | LibraryThing | https://www.librarything.com/profile/{target}         |
+| 9   | Memrise      | https://www.memrise.com/user/hedywibianto/                  |
+| 10  | Sketchfab    | https://sketchfab.com/{target}                        |
+| 11  | Smule        | https://www.smule.com/{target}                        |
+| 12  | TikTok       | https://www.tiktok.com/{target}                      |
+| 13  | hunting.ru   | https://www.hunting.ru/forum/members/?username={target}|
+| 14  | BabyRu       | https://www.baby.ru/u/{target}                        |
 
-setelaah itu masing masing link website  scrapping  dengan beautifulsoup4   
+
+## 2setelaah itu masing masing link website  atau link profile scrapping  dengan beautifulsoup4   
 from urllib.parse import quote_plus
 from bs4 import BeautifulSoup
 import requests
