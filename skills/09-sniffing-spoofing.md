@@ -42,4 +42,5 @@ macchanger -m 00:11:22:33:44:55 eth0
 macchanger → bettercap/ettercap (ARP spoof) → tcpdump/wireshark (capture) → analisa
 ```
 
-> ⚠️ MITM hanya di jaringan milik sendiri / lab berizin.
+
+##lakukan skill ini di ubuntu debian dan perangkat linux lainnnya 
