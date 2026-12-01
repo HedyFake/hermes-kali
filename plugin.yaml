@@ -1,0 +1,92 @@
+name: blackarch-pentest-toolkit
+display_name: "BlackArch Pentest Toolkit"
+version: 1.0.0
+author: hermes-agent
+license: MIT
+description: |
+  Skill plugin untuk Hermes Agent yang mengkategorikan 2868 tools BlackArch Linux
+  berdasarkan kegunaan (pentest, red team, forensics, OSINT, dll).
+  Setiap kategori memiliki contoh penggunaan dan workflow interaktif.
+
+trigger_keywords:
+  - pentest, penetration test, blackarch, hack, exploit
+  - scan, recon, osint, sniff, spoof, mitm
+  - wifi attack, wps, deauth, handshake
+  - sql injection, sqli, xss, ssrf
+  - reverse engineering, decompile
+  - forensics, autopsy, memory dump
+  - social engineering, phishing
+  - active directory, kerberoast
+
+permissions:
+  shell: true
+  network: true
+  root_required_for:
+    - wireless
+    - sniffing
+    - spoofing
+    - injection
+
+categories:
+  - id: information-gathering
+    file: skills/01-information-gathering.md
+    icon: "🔍"
+  - id: vulnerability-analysis
+    file: skills/02-vulnerability-analysis.md
+    icon: "🛡️"
+  - id: web-app
+    file: skills/03-web-app.md
+    icon: "🌐"
+  - id: database
+    file: skills/04-database.md
+    icon: "🗄️"
+  - id: password
+    file: skills/05-password.md
+    icon: "🔑"
+  - id: wireless
+    file: skills/06-wireless.md
+    icon: "📡"
+  - id: reverse-engineering
+    file: skills/07-reverse-engineering.md
+    icon: "🔬"
+  - id: exploitation
+    file: skills/08-exploitation.md
+    icon: "💥"
+  - id: sniffing-spoofing
+    file: skills/09-sniffing-spoofing.md
+    icon: "🕵️"
+  - id: post-exploitation
+    file: skills/10-post-exploitation.md
+    icon: "🚪"
+  - id: forensics
+    file: skills/11-forensics.md
+    icon: "🔎"
+  - id: reporting
+    file: skills/12-reporting.md
+    icon: "📊"
+  - id: social-engineering
+    file: skills/13-social-engineering.md
+    icon: "🎭"
+  - id: active-directory
+    file: skills/14-active-directory.md
+    icon: "🏢"
+  - id: cloud-security
+    file: skills/15-cloud-security.md
+    icon: "☁️"
+  - id: mobile
+    file: skills/16-mobile.md
+    icon: "📱"
+  - id: osint
+    file: skills/17-osint.md
+    icon: "🌍"
+  - id: fuzzing
+    file: skills/18-fuzzing.md
+    icon: "🎯"
+
+workflows:
+  - id: wifi-attack
+    file: workflows/wifi-attack.yaml
+  - id: web-pentest
+    file: workflows/web-pentest.yaml
+  - id: ad-attack
+    file: workflows/ad-attack.yaml
