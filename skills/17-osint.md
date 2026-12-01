@@ -40,4 +40,4 @@ spiderfoot -s target.com -o tab
 theHarvester/spiderfoot (lebar) → sherlock/maigret (username) → holehe/ghunt (email) → korelasi manual
 ```
 
-> ⚠️ Gunakan hanya untuk recon berizin / investigasi sah. Hormati privasi & hukum setempat.
+##lakukan skill ini di ubuntu debian dan perangkat linux lainnnya 
