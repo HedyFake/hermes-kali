@@ -111,13 +111,4 @@ hermes plugin list | grep blackarch
 hermes run workflow wifi-attack
 ```
 
-## ⚠️ Catatan Etika
-
-Plugin ini **hanya** untuk:
-
-- ✅ Penetration testing pada sistem milik sendiri / berizin tertulis
-- ✅ CTF, lab, dan pelatihan (HTB, THM, VulnHub)
-- ✅ Bug bounty program yang resmi
-
-Jangan digunakan untuk menyerang jaringan tanpa izin — melanggar **UU ITE (Indonesia)**
-& hukum siber internasional.
+##lakukan skill ini di ubuntu debian dan perangkat linux lainnnya 
