@@ -119,7 +119,13 @@ F. Prestasi
 
 
 ## 5 jika nomor hp ada kamu teruskan untuk menggunakan tool getcontact yang ada di bawah ini  
- ## 6 ambil link profile gambarnya dan tampilkan di terminal kitty
+ ## 6 ambil link profile gambarnya dan tampilkan di terminal kitty unduh gambarnya
+ lalu tampilkan dengan 
+
+ ```bash
+
+kitty +kitten icat  {image}
+```
 
 ## Tools Utama & Contoh Penggunaan
 
